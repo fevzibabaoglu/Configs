@@ -26,7 +26,11 @@ remove(
 
 // Remove Custom
 remove(
-	find="Open with Visual Studio|Run with PowerShell|Open Linux shell here|Open PowerShell window here|Browse path with PeaZip"
+	find="Open with Visual Studio|Run with PowerShell|Open Linux shell here|Open PowerShell window here|Browse path with PeaZip|Open Git GUI here|Open Git Bash here|Play with VLC media player|Add to VLC media player's Playlist|AMD Software: Adrenalin Edition"
+)
+remove(
+	find="Extract here (smart new folder)|Open as archive|Browse path with PeaZip|Encrypt (7Z)|Convert|CRC, hash and file tools"
+	in="PeaZip"
 )
 
 
