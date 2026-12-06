@@ -1,0 +1,19 @@
+@-moz-document domain("youtube.com") {
+
+/* Overlays: paid-promotion notice and link, suggested actions,
+   channel watermark, timely-action overlays */
+a[href*="https://support.google.com/youtube?p=ppp"],
+.ytp-suggested-action,
+.annotation.annotation-type-custom.iv-branding,
+.ytmPaidContentOverlayHost,
+.ytwTimelyActionsOverlayViewModelHost,
+.ytp-paid-content-overlay {
+  display: none !important;
+}
+
+/* No horizontal scrollbar */
+html, body, ytd-app, ytd-page-manager, ytd-watch-flexy {
+  overflow-x: hidden !important;
+}
+
+}
