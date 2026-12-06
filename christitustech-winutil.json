@@ -1,0 +1,17 @@
+[
+  "WPFTweaksActivity",
+  "WPFTweaksConsumerFeatures",
+  "WPFTweaksDisableExplorerAutoDiscovery",
+  "WPFTweaksWPBT",
+  "WPFTweaksLocation",
+  "WPFTweaksServices",
+  "WPFTweaksTelemetry",
+  "WPFTweaksDeliveryOptimization",
+  "WPFTweaksDiskCleanup",
+  "WPFTweaksDeleteTempFiles",
+  "WPFTweaksEndTaskOnTaskbar",
+  "WPFTweaksRestorePoint",
+  "WPFTweaksRemoveHomeAndGallery",
+  "WPFTweaksRemoveEdge",
+  "WPFTweaksPreventDeviceMetadataFromNetwork"
+]
