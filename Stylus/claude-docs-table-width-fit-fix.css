@@ -1,0 +1,9 @@
+@-moz-document domain("claudeusercontent.com") {
+
+[data-lfile-doc] .ProseMirror .tableWrapper > table {
+  --cw-table-col: min(var(--measure), calc(100% - var(--table-out, 0px) + var(--table-rail, 0px)));
+  width: var(--cw-table-col) !important;
+  max-width: var(--cw-table-col) !important;
+}
+
+}

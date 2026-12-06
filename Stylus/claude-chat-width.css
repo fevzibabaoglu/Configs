@@ -1,0 +1,33 @@
+@-moz-document domain("claude.ai"), domain("claudeusercontent.com") {
+
+:root {
+  --cw-percent: 50;                          /* % of the browser window width, all views */
+
+  /* Optional per-view overrides; both default to --cw-percent */
+  --cw-chat-percent: var(--cw-percent);      /* chat messages + message box */
+  --cw-doc-percent: var(--cw-percent);       /* MD files, research reports, docs */
+}
+
+}
+
+@-moz-document domain("claude.ai") {
+
+:root {
+  --transcript-width: min(calc(var(--cw-chat-percent) * 1vw), 100%) !important;
+}
+
+#wiggle-file-content,              /* MD / text file view */
+div:has(> #markdown-artifact) {    /* research report */
+  max-width: min(calc(var(--cw-doc-percent) * 1vw), 100%) !important;
+  margin-inline: auto !important;
+}
+
+}
+
+@-moz-document domain("claudeusercontent.com") {
+
+[data-lfile-doc] {
+  --measure-base: calc(var(--cw-doc-percent) * var(--cw-window-width, 100vw) / 100) !important;
+}
+
+}
